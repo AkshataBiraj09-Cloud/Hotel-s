@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shubham Hotel | Pure Veg Restaurant</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    line-height:1.6;
+}
+
+header{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+nav{
+    background:#1b5e20;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    height:450px;
+    background:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200') center/cover;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:50px;
+    background:rgba(0,0,0,0.6);
+    padding:10px 20px;
+}
+
+.hero p{
+    background:rgba(0,0,0,0.6);
+    padding:10px 20px;
+    margin-top:10px;
+}
+
+section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+.menu-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.menu-item{
+    background:white;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+}
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:15px;
+}
+
+.gallery img{
+    width:300px;
+    border-radius:10px;
+}
+
+.contact{
+    background:white;
+    max-width:700px;
+    margin:auto;
+    padding:30px;
+    border-radius:10px;
+}
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Shubham Hotel</h1>
+    <p>Pure Veg Restaurant</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Welcome to Shubham Hotel</h1>
+    <p>Delicious Pure Vegetarian Food for Every Family</p>
+</div>
+
+<section id="about">
+    <h2>About Us</h2>
+    <br>
+    <p>
+        Shubham Hotel is a popular pure vegetarian restaurant located in
+        Mangur, Taluka Nipani, District Belagavi. We serve fresh,
+        hygienic and tasty vegetarian meals in a comfortable
+        family-friendly environment.
+    </p>
+</section>
+
+<section id="menu">
+    <h2>Our Special Menu</h2>
+    <br>
+
+    <div class="menu-container">
+
+        <div class="menu-item">
+            <h3>Paneer Butter Masala</h3>
+            <p>₹180</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>Veg Kolhapuri</h3>
+            <p>₹170</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>Masala Dosa</h3>
+            <p>₹90</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>Veg Biryani</h3>
+            <p>₹150</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>South Indian Thali</h3>
+            <p>₹120</p>
+        </div>
+
+        <div class="menu-item">
+            <h3>Fresh Lime Juice</h3>
+            <p>₹40</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="gallery">
+    <h2>Food Gallery</h2>
+    <br>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600" alt="Food">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600" alt="Food">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600" alt="Food">
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <br>
+
+    <div class="contact">
+        <p><strong>Phone:</strong> +91 9876543210</p>
+        <p><strong>Email:</strong> shubhamhotel@gmail.com</p>
+        <p><strong>Address:</strong> Mangur, Taluka Nipani, District Belagavi, Karnataka</p>
+        <br>
+
+        <a href="https://wa.me/919876543210">
+            <button style="padding:12px 20px;background:#25D366;color:white;border:none;border-radius:5px;cursor:pointer;">
+                Contact on WhatsApp
+            </button>
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Shubham Hotel | Mangur, Nipani, Belagavi</p>
+</footer>
+
+</body>
+</html>
